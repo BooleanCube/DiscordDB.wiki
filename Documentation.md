@@ -63,4 +63,6 @@ database.addKey("key", "value");
 database.removeKey("key");
 ```
 
+----
+
 Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
