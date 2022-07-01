@@ -3,6 +3,7 @@
 
 ## Basic Database Implementation and Usage
 ```java
+
 /**
  * Creates a database file and adds it to the cache
  * @param dbName database name
@@ -12,6 +13,7 @@
  * @throws FileNotFoundException could not find directory
  */
 DatabaseManager.createDatabase("database_name");
+
 /**
  * Returns the database object based on the database name
  * @param dbName database name
@@ -23,24 +25,28 @@ DatabaseObject database = DatabaseManager.getDatabase("database_name");
  * @return String with database name
  */
 database.getName();
+
 /**
  * Get value given key from the cache
  * @param key String key
  * @return String value corresponding to key
  */
 database.getValue("key");
+
 /**
  * Get value given key as integer from the cache
  * @param key String key
  * @return Integer value corresponding to key
  */
 database.getValueInt("key");
+
 /**
  * Get value given key as a long from the cache
  * @param key String key
  * @return Long value corresponding to key
  */
 database.getValueLong("key");
+
 /**
  * Update value at key, Add if key does not exist
  * (both database and cache)
@@ -48,6 +54,7 @@ database.getValueLong("key");
  * @param value new value String
  */
 database.updateValue("key", "value");
+
 /**
  * Add key to value relationship
  * (both database and cache)
@@ -55,12 +62,14 @@ database.updateValue("key", "value");
  * @param value value String corresponding to key
  */
 database.addKey("key", "value");
+
 /**
  * Remove key
  * both database and cache
  * @param key key String to be removed
  */
 database.removeKey("key");
+
 ```
 
 ----
