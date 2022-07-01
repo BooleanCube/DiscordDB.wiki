@@ -1,1 +1,5 @@
-Welcome to the DiscordDB wiki!
+> Welcome to the DiscordDB wiki!
+
+# Pages
+
+- [Documentation](https://github.com/BooleanCube/DiscordDB/wiki/Documentation)
