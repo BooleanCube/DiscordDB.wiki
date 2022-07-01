@@ -1,6 +1,7 @@
 `DatabaseManager` is the main database manager class which will give you access to every database. <br>
 `DatabaseObject` is the database object class with all the methods to access the data within the database.
 
+## Basic Database Implementation and Usage
 ```java
 /**
  * Creates a database file and adds it to the cache
@@ -61,3 +62,5 @@ database.addKey("key", "value");
  */
 database.removeKey("key");
 ```
+
+Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
