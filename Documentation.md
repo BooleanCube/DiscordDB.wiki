@@ -20,6 +20,7 @@ DatabaseManager.createDatabase("database_name");
  * @return {@link DatabaseObject} representing a database
  */
 DatabaseObject database = DatabaseManager.getDatabase("database_name");
+
 /**
  * Get database name
  * @return String with database name
