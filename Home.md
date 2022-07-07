@@ -1,4 +1,6 @@
-> Welcome to the DiscordDB wiki!
+# DiscordDB (JDA Database Library)
+
+> Welcome to the DiscordDB wiki! Here to make your discord bot development 10x times easier with easier to use database libraries.
 
 ## Examples
 ```java
