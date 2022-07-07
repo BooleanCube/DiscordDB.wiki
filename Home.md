@@ -1,6 +1,6 @@
 # DiscordDB (JDA Database Library)
 
-> Welcome to the DiscordDB wiki! Here to make your discord bot development 10x times easier with easier to use database libraries.
+> Welcome to the DiscordDB wiki! Here to make your discord bot development process 10x times easier with simpler to use database libraries.
 
 ## Examples
 ```java
@@ -60,6 +60,8 @@ To get the documentation for the latest stable version of DiscordDB, go to the [
 *Note however, that this will only contain the documentation for the latest stable version. <br>
 To get the documentation for previous stable builds as well click on the link in the [documentation wiki page](https://github.com/BooleanCube/DiscordDB/wiki/Documentation).*
 
+## Installation
+The easiest and most recommended way to install the DiscordDB library is to use JitPack or maven-central via maven or gradle rather than manually downloading the source code. All the instructions towards the installation of DiscordDB is in the [installation manual](https://github.com/BooleanCube/DiscordDB/wiki/Installation).
 
 ## Help
 If you ran into trouble while using the DiscordDB library and are looking for help. Take a look in the [issues page](https://github.com/BooleanCube/DiscordDB/issues) to see if there are others with similar bugs. If not, create a new issue to notify the developers or contributors of this issue.
