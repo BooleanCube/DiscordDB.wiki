@@ -52,7 +52,7 @@ public class UsageExample {
 
 }
 ```
-To get more examples, visit the [examples directory]()
+To get more examples, visit the [examples directory](https://github.com/BooleanCube/DiscordDB/tree/main/src/examples/java)
 
 ## Documentation
 To get the documentation for the latest stable version of DiscordDB, go to the [documentation page](https://booleancube.github.io/projects/discorddb/main.html).
