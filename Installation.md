@@ -1,4 +1,4 @@
-## Installation
+## JitPack Installation
 [![](https://jitpack.io/v/BooleanCube/DiscordDB.svg)](https://jitpack.io/#BooleanCube/DiscordDB)
 
 Latest Release: [Github Releases](https://github.com/BooleanCube/DiscordDB/releases)
