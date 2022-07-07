@@ -76,3 +76,9 @@ database.removeKey("key");
 ----
 
 Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
+
+### Documentation for Builds
+
+| Build Version   | Documentation Link                                                                                            |
+|-----------------|---------------------------------------------------------------------------------------------------------------|
+| v1.0.7          | [Documentation (Build v1.0.7)](https://booleancube.github.io/projects/discorddb/1-0-7/discorddb/package-summary.html) |
