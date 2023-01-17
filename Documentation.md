@@ -1,7 +1,19 @@
+Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
+
+### Documentation for Builds
+
+| Build Version   | Documentation Link                                                                                                    |
+|-----------------|---------------------------------------------------------------------------------------------------------------------- |
+| v1.0.7          | [Documentation (Build v1.0.7)](https://booleancube.github.io/projects/discorddb/1-0-7/discorddb/package-summary.html) |
+| v1.1.3          | [Documentation (Build v1.1.3)](https://booleancube.github.io/projects/discorddb/1-1-3/discorddb/package-summary.html) |
+
+----
+
+## Basic Database Implementation and Usage
+
 `DatabaseManager` is the main database manager class which will give you access to every database. <br>
 `DatabaseObject` is the database object class with all the methods to access the data within the database.
 
-## Basic Database Implementation and Usage
 ```java
 
 /**
@@ -72,14 +84,3 @@ database.addKey("key", "value");
 database.removeKey("key");
 
 ```
-
-----
-
-Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
-
-### Documentation for Builds
-
-| Build Version   | Documentation Link                                                                                                    |
-|-----------------|---------------------------------------------------------------------------------------------------------------------- |
-| v1.0.7          | [Documentation (Build v1.0.7)](https://booleancube.github.io/projects/discorddb/1-0-7/discorddb/package-summary.html) |
-| v1.1.3          | [Documentation (Build v1.1.3)](https://booleancube.github.io/projects/discorddb/1-1-3/discorddb/package-summary.html) |
