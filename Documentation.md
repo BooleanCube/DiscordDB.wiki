@@ -79,6 +79,7 @@ Visit the official [documentation](https://booleancube.github.io/projects/discor
 
 ### Documentation for Builds
 
-| Build Version   | Documentation Link                                                                                            |
-|-----------------|---------------------------------------------------------------------------------------------------------------|
+| Build Version   | Documentation Link                                                                                                    |
+|-----------------|---------------------------------------------------------------------------------------------------------------------- |
 | v1.0.7          | [Documentation (Build v1.0.7)](https://booleancube.github.io/projects/discorddb/1-0-7/discorddb/package-summary.html) |
+| v1.1.3          | [Documentation (Build v1.1.3)](https://booleancube.github.io/projects/discorddb/1-1-3/discorddb/package-summary.html) |
