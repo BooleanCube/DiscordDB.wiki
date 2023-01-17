@@ -1,4 +1,4 @@
-Visit the official [documentation](https://booleancube.github.io/projects/discorddb/discorddb/package-summary.html) for more.
+Visit the official [documentation](https://booleancube.github.io/projects/discorddb/main) for more.
 
 ### Documentation for Builds
 
