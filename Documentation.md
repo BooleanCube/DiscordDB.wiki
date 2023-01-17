@@ -1,6 +1,6 @@
 Visit the official [documentation](https://booleancube.github.io/projects/discorddb/main) for more.
 
-### Documentation for Builds
+## Documentation for Builds
 
 | Build Version   | Documentation Link                                                                                                    |
 |-----------------|---------------------------------------------------------------------------------------------------------------------- |
