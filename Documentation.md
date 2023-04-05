@@ -43,7 +43,7 @@ database.getName();
 /**
  * Get value given key from the cache
  * @param key String key
- * @return String value corresponding to key
+ * @return Object value corresponding to key
  */
 database.getValue("key");
 
@@ -52,20 +52,20 @@ database.getValue("key");
  * @param key String key
  * @return Integer value corresponding to key
  */
-database.getValueInt("key");
+database.getIntegerValue("key");
 
 /**
  * Get value given key as a long from the cache
  * @param key String key
  * @return Long value corresponding to key
  */
-database.getValueLong("key");
+database.getLongValue("key");
 
 /**
  * Update value at key, Add if key does not exist
  * (both database and cache)
  * @param key key String to new value
- * @param value new value String
+ * @param value new value Object
  */
 database.updateValue("key", "value");
 
@@ -73,7 +73,7 @@ database.updateValue("key", "value");
  * Add key to value relationship
  * (both database and cache)
  * @param key key String of value
- * @param value value String corresponding to key
+ * @param value value Object corresponding to key
  */
 database.addKey("key", "value");
 
