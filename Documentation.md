@@ -6,6 +6,7 @@ Visit the official [documentation](https://booleancube.github.io/projects/discor
 |-----------------|---------------------------------------------------------------------------------------------------------------------- |
 | v1.0.7          | [Documentation (Build v1.0.7)](https://booleancube.github.io/projects/discorddb/1-0-7/discorddb/package-summary.html) |
 | v1.1.3          | [Documentation (Build v1.1.3)](https://booleancube.github.io/projects/discorddb/1-1-3/discorddb/package-summary.html) |
+| v2.1.0          | [Documentation (Build v2.1.0)](https://booleancube.github.io/projects/discorddb/2-1-0/overview-summary.html)          |
 
 ----
 
